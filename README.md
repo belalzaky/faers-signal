@@ -2,8 +2,7 @@
 
 Implementing disproportionality analysis on the FDA Adverse Event Reporting System (FAERS) — the core statistical method used by pharmacovigilance teams at the EMA, FDA, and pharmaceutical companies to detect drug safety signals from spontaneous reporting data. Built lap by lap from a 2×2 contingency table through to a validated panel with negative controls.
 
-> First-year Pharmacology student at King's College London, building data skills in public.
-> Write-ups: [belalzaky.substack.com](https://belalzaky.substack.com) · [LinkedIn](https://www.linkedin.com/in/belalzaky)
+> Pharmacology BSc at King's College London. Full write-up and interactive version: [belalzaky.uk](https://belalzaky.uk) · [Substack](https://belalzaky.substack.com) · [LinkedIn](https://www.linkedin.com/in/belalzaky)
 
 ---
 
